@@ -1,0 +1,51 @@
+name: Turkish screenshots
+on:
+  push:
+    branches: [tr-screenshots]
+    paths-ignore: [.github/workflows/tr-shots-publish.yml]
+  workflow_dispatch:
+jobs:
+  shots:
+    runs-on: windows-latest
+    timeout-minutes: 90
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .node-version
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 12.26.0
+      - name: Install Rust
+        run: |
+          rustup toolchain install stable-x86_64-pc-windows-msvc --profile minimal --no-self-update
+          rustup default stable-x86_64-pc-windows-msvc
+          rustc --version
+      - uses: Swatinem/rust-cache@v2
+      - run: pnpm install --frozen-lockfile
+      - name: Build
+        run: |
+          cargo build -p argus --bin argus
+          cargo build --release -p argus-window-probe --features capture
+      - name: Tests
+        continue-on-error: true
+        run: |
+          node scripts/i18n.mjs
+          cargo test -p argus-core i18n
+          cargo test -p argus-app
+          cargo test -p argus --lib
+      - name: Turkish screenshots
+        run: |
+          node scripts/ui-shots.mjs l10n-tr tools/window-probe/steps/localization.json --language tr-TR
+          node scripts/ui-shots.mjs l10n-tr-light tools/window-probe/steps/localization.json --language tr-TR --theme light || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: tr-screenshots
+          path: target/native-validation
+          if-no-files-found: warn

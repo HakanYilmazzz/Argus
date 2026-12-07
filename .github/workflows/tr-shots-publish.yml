@@ -1,0 +1,24 @@
+name: Publish Turkish screenshots
+on:
+  push:
+    branches: [tr-screenshots]
+    paths: [.github/workflows/tr-shots-publish.yml]
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - name: Download and push images
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run download 47691656688 --repo "$GITHUB_REPOSITORY" -n tr-screenshots -D shots
+          find shots -type f | head -100
+          mkdir out && cd out && git init -q -b tr-shots
+          cp -r ../shots/. .
+          find . -type f ! -path './.git/*' ! -name '*.png' ! -name '*.json' -delete
+          git config user.name "HakanYilmazzz"; git config user.email "HakanYilmazzz@users.noreply.github.com"
+          git add -A && git commit -qm "Turkish screenshots"
+          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" tr-shots
