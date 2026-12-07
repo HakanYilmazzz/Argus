@@ -1,0 +1,4550 @@
+{
+  "identifier": "dev.argus.taskmanager.test.l10n-tr",
+  "live": false,
+  "inspections": {
+    "welcome": {
+      "event": "ui-layout",
+      "label": "welcome",
+      "page": "about",
+      "device": "cpu",
+      "vitals": {
+        "targetVisible": false,
+        "items": 0,
+        "height": 0,
+        "target": 0,
+        "pageHeight": 663,
+        "requiredHeight": 503,
+        "settled": true,
+        "activeCharts": 0
+      },
+      "visibility": {
+        "enabled": false,
+        "pids": []
+      },
+      "processTree": {
+        "view": "apps",
+        "visibleRows": 0,
+        "visibleChildren": 0,
+        "expandedParents": 0,
+        "searching": false,
+        "titles": [],
+        "heldOrder": false,
+        "selectedInView": null
+      },
+      "selectedRow": null,
+      "animations": {
+        "ui": false,
+        "window": false,
+        "charts": "Off"
+      },
+      "cpuTemperatureHistory": {
+        "recentSamples": 0,
+        "recentMissing": 0,
+        "last": null
+      },
+      "systemBackdrop": true,
+      "backgroundAlpha": 0,
+      "graphics": {
+        "softwareRequested": false,
+        "software": false,
+        "requestedAdapter": "auto",
+        "adapter": {
+          "vendorId": 5140,
+          "deviceId": 140,
+          "subSysId": 0,
+          "pci": [
+            0,
+            22048,
+            57543
+          ]
+        }
+      },
+      "userGroups": {
+        "mode": "auto",
+        "grouped": false,
+        "users": 1,
+        "headings": []
+      },
+      "dialog": {
+        "kind": "onboarding",
+        "title": "Karşılama rehberi",
+        "step": 0,
+        "stepScrollY": 0,
+        "ready": true,
+        "hasError": false,
+        "identity": null,
+        "allPrivileges": null,
+        "identitySummary": null,
+        "failureKind": null,
+        "settled": true,
+        "centered": true,
+        "top": 86.5,
+        "height": 607,
+        "scrollY": 0
+      },
+      "tray": {
+        "visible": false,
+        "panel": false,
+        "samplingShown": true,
+        "cutScrolls": false,
+        "cutEnd": false
+      },
+      "monitors": {
+        "desktop": null,
+        "taskbar": null,
+        "taskbarStyle": "labels",
+        "taskbarSize": "medium",
+        "taskbarRows": 2,
+        "taskbarColored": false,
+        "taskbarOpacity": 100,
+        "taskbarFormat": {
+          "brief": false,
+          "megabytes": false,
+          "decimals": "auto",
+          "bare": false,
+          "average": 1
+        },
+        "taskbarValues": [],
+        "taskbarNames": {},
+        "taskbarSwapped": [],
+        "taskbarLabels": [],
+        "taskbarCut": [],
+        "taskbarLit": null,
+        "naming": null,
+        "kinds": {
+          "desktop": [
+            "cpu",
+            "memory",
+            "gpu",
+            "disk",
+            "network",
+            "other"
+          ],
+          "taskbar": [
+            "cpu",
+            "memory",
+            "gpu",
+            "disk",
+            "network",
+            "other"
+          ]
+        },
+        "taskbarMetrics": [
+          "cpu",
+          "memory",
+          "network"
+        ],
+        "thresholds": {},
+        "taskbarDisplay": "",
+        "taskbarFont": "",
+        "taskbarOn": null,
+        "displays": [
+          "\\\\?\\DISPLAY#MSH062E#5&1a097cd8&0&UID5527112#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7}"
+        ],
+        "taskbarPanel": [
+          {
+            "kind": "cpu",
+            "devices": [
+              {
+                "tab": "",
+                "chosen": false,
+                "options": [
+                  {
+                    "key": "cpu",
+                    "on": true,
+                    "cut": false
+                  },
+                  {
+                    "key": "cpuTemperature",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "cpuClock",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "cpuPower",
+                    "on": false,
+                    "cut": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "memory",
+            "devices": [
+              {
+                "tab": "",
+                "chosen": false,
+                "options": [
+                  {
+                    "key": "memory",
+                    "on": true,
+                    "cut": false
+                  },
+                  {
+                    "key": "memoryUsed",
+                    "on": false,
+                    "cut": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "gpu",
+            "devices": [
+              {
+                "tab": "",
+                "chosen": false,
+                "options": [
+                  {
+                    "key": "gpu",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "gpuTemperature",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "gpuMemory",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "gpuClock",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "gpuPower",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "gpuFan",
+                    "on": false,
+                    "cut": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "disk",
+            "devices": [
+              {
+                "tab": "Akıllı disk gösterimi",
+                "chosen": false,
+                "options": [
+                  {
+                    "key": "disk",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "diskActive",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "diskTemperature",
+                    "on": false,
+                    "cut": false
+                  }
+                ]
+              },
+              {
+                "tab": "C:",
+                "chosen": false,
+                "options": [
+                  {
+                    "key": "disk@disk:nvme|Samsung SSD 990 PRO 2TB|2000000000000",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "diskActive@disk:nvme|Samsung SSD 990 PRO 2TB|2000000000000",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "diskTemperature@disk:nvme|Samsung SSD 990 PRO 2TB|2000000000000",
+                    "on": false,
+                    "cut": false
+                  }
+                ]
+              },
+              {
+                "tab": "D: E:",
+                "chosen": false,
+                "options": [
+                  {
+                    "key": "disk@disk:sata|WDC WD40EZAZ-00SF3B0|4000000000000",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "diskActive@disk:sata|WDC WD40EZAZ-00SF3B0|4000000000000",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "diskTemperature@disk:sata|WDC WD40EZAZ-00SF3B0|4000000000000",
+                    "on": false,
+                    "cut": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "network",
+            "devices": [
+              {
+                "tab": "",
+                "chosen": false,
+                "options": [
+                  {
+                    "key": "network",
+                    "on": true,
+                    "cut": false
+                  },
+                  {
+                    "key": "network@nic:Intel(R) Wi-Fi 6E AX211 160MHz|WLAN",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "network@nic:Hyper-V Virtual Ethernet Adapter|vEthernet (WSL)",
+                    "on": false,
+                    "cut": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "other",
+            "devices": [
+              {
+                "tab": "",
+                "chosen": false,
+                "options": [
+                  {
+                    "key": "battery",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "uptime",
+                    "on": false,
+                    "cut": false
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "toasts": [],
+      "diagnosticCopy": null,
+      "diagnosticCopyReady": false,
+      "skippedRequest": {
+        "command": "watch_process",
+        "args": {
+          "action": {
+            "op": "status"
+          }
+        }
+      },
+      "performance": {
+        "devices": [
+          "cpu",
+          "memory",
+          "disk:0",
+          "disk:1",
+          "nic:1",
+          "nic:2",
+          "gpu:7001",
+          "bat:0"
+        ],
+        "hidden": [],
+        "diskOrder": "number",
+        "arranged": [],
+        "selected": "cpu",
+        "kernelTime": true,
+        "cpuMode": "overall",
+        "coreFilter": "all",
+        "overallSeries": 2,
+        "coreSeries": null,
+        "coreColumns": 0,
+        "coreRoom": [
+          0,
+          0,
+          0
+        ],
+        "coreCaption": "full",
+        "coreKinds": [
+          "p",
+          "e"
+        ],
+        "diskDetails": null
+      },
+      "star": {
+        "shown": false,
+        "remind": true
+      },
+      "history": {
+        "page": "system",
+        "follow": true,
+        "picker": false,
+        "pickerState": null,
+        "chooser": null,
+        "ranges": null,
+        "axesMoving": false,
+        "held": false,
+        "range": "Last(300000)",
+        "view": [
+          1792731564000,
+          1792731864000
+        ],
+        "extent": [
+          1792731564000,
+          1792731864000
+        ],
+        "pin": null,
+        "selection": null,
+        "mode": "moment",
+        "lanes": [
+          {
+            "id": 1,
+            "reading": "cpu",
+            "overlay": "cpuTemp",
+            "weight": 1
+          }
+        ],
+        "active": 1,
+        "points": {
+          "count": 330,
+          "bucket": 1000,
+          "keys": [
+            "battery",
+            "cpu",
+            "cpuPeak",
+            "cpuTemp",
+            "diskRead",
+            "diskWrite",
+            "gpu",
+            "memTotal",
+            "memUsed",
+            "netReceive",
+            "netSend"
+          ]
+        },
+        "frameAt": null,
+        "hover": null,
+        "tableScrollY": 0,
+        "tableScrollMax": 728
+      },
+      "sequence": 60,
+      "timestamp": 1792731865090,
+      "processIcons": 0,
+      "allocationHeadroomBytes": 2035224576,
+      "nativeWindow": {
+        "visible": true,
+        "maximized": false,
+        "topmost": false,
+        "width": 1028,
+        "height": 780,
+        "viewportMatchesClient": true
+      },
+      "width": 1028,
+      "height": 780,
+      "scaleFactor": 1,
+      "remSize": 16,
+      "cpuPlot": [
+        294,
+        175,
+        690,
+        239
+      ],
+      "performanceScrollY": 0,
+      "performanceCardHeight": 661,
+      "aboutScroll": {
+        "max": 281,
+        "offset": 0,
+        "canScroll": true,
+        "atEnd": false
+      },
+      "settingsScrollY": 4566,
+      "settingsTop": 0,
+      "sections": {
+        "settings": "language",
+        "components": "tray",
+        "cards": {
+          "settings": [
+            250,
+            752
+          ],
+          "components": null
+        },
+        "search": {
+          "settings": {
+            "sections": [
+              "language",
+              "startup",
+              "hotkey",
+              "privilege",
+              "motion",
+              "data",
+              "ai",
+              "rules",
+              "update"
+            ],
+            "cards": 50
+          },
+          "components": {
+            "sections": [],
+            "cards": 0
+          }
+        }
+      },
+      "pickedRows": [],
+      "watch": null,
+      "watchAction": null,
+      "lastCopy": null,
+      "tableCsv": null,
+      "caption": {
+        "keepOnTop": false,
+        "keepOnTopIsClient": false,
+        "underCaptionsDrags": true
+      },
+      "pageBar": {
+        "level": 0,
+        "tabIcons": false,
+        "pickingWindow": false,
+        "pickWindowLeftOfMore": true,
+        "tabViewport": [
+          12,
+          48,
+          728,
+          80
+        ],
+        "tabTargets": {
+          "about": [
+            649,
+            48,
+            728,
+            80
+          ],
+          "components": [
+            499,
+            48,
+            579,
+            80
+          ],
+          "history": [
+            430,
+            48,
+            497,
+            80
+          ],
+          "network": [
+            341,
+            48,
+            428,
+            80
+          ],
+          "performance": [
+            84,
+            48,
+            175,
+            80
+          ],
+          "processes": [
+            12,
+            48,
+            82,
+            80
+          ],
+          "services": [
+            177,
+            48,
+            258,
+            80
+          ],
+          "settings": [
+            581,
+            48,
+            647,
+            80
+          ],
+          "startup": [
+            260,
+            48,
+            339,
+            80
+          ]
+        },
+        "selectedTabVisible": true
+      }
+    },
+    "minimum-welcome": {
+      "event": "ui-layout",
+      "label": "minimum-welcome",
+      "page": "settings",
+      "device": "cpu",
+      "vitals": {
+        "targetVisible": false,
+        "items": 0,
+        "height": 0,
+        "target": 0,
+        "pageHeight": 354,
+        "requiredHeight": 522.142333984375,
+        "settled": true,
+        "activeCharts": 0
+      },
+      "visibility": {
+        "enabled": false,
+        "pids": []
+      },
+      "processTree": {
+        "view": "apps",
+        "visibleRows": 0,
+        "visibleChildren": 0,
+        "expandedParents": 0,
+        "searching": false,
+        "titles": [],
+        "heldOrder": false,
+        "selectedInView": null
+      },
+      "selectedRow": null,
+      "animations": {
+        "ui": false,
+        "window": false,
+        "charts": "Off"
+      },
+      "cpuTemperatureHistory": {
+        "recentSamples": 0,
+        "recentMissing": 0,
+        "last": null
+      },
+      "systemBackdrop": true,
+      "backgroundAlpha": 0,
+      "graphics": {
+        "softwareRequested": false,
+        "software": false,
+        "requestedAdapter": "auto",
+        "adapter": {
+          "vendorId": 5140,
+          "deviceId": 140,
+          "subSysId": 0,
+          "pci": [
+            0,
+            22048,
+            57543
+          ]
+        }
+      },
+      "userGroups": {
+        "mode": "auto",
+        "grouped": false,
+        "users": 1,
+        "headings": []
+      },
+      "dialog": {
+        "kind": "onboarding",
+        "title": "Karşılama rehberi",
+        "step": 0,
+        "stepScrollY": 172,
+        "ready": true,
+        "hasError": false,
+        "identity": null,
+        "allPrivileges": null,
+        "identitySummary": null,
+        "failureKind": null,
+        "settled": true,
+        "centered": true,
+        "top": 36.5,
+        "height": 407,
+        "scrollY": 0
+      },
+      "tray": {
+        "visible": false,
+        "panel": false,
+        "samplingShown": true,
+        "cutScrolls": false,
+        "cutEnd": false
+      },
+      "monitors": {
+        "desktop": null,
+        "taskbar": null,
+        "taskbarStyle": "labels",
+        "taskbarSize": "medium",
+        "taskbarRows": 2,
+        "taskbarColored": false,
+        "taskbarOpacity": 100,
+        "taskbarFormat": {
+          "brief": false,
+          "megabytes": false,
+          "decimals": "auto",
+          "bare": false,
+          "average": 1
+        },
+        "taskbarValues": [],
+        "taskbarNames": {},
+        "taskbarSwapped": [],
+        "taskbarLabels": [],
+        "taskbarCut": [],
+        "taskbarLit": null,
+        "naming": null,
+        "kinds": {
+          "desktop": [
+            "cpu",
+            "memory",
+            "gpu",
+            "disk",
+            "network",
+            "other"
+          ],
+          "taskbar": [
+            "cpu",
+            "memory",
+            "gpu",
+            "disk",
+            "network",
+            "other"
+          ]
+        },
+        "taskbarMetrics": [
+          "cpu",
+          "memory",
+          "network"
+        ],
+        "thresholds": {},
+        "taskbarDisplay": "",
+        "taskbarFont": "",
+        "taskbarOn": null,
+        "displays": [
+          "\\\\?\\DISPLAY#MSH062E#5&1a097cd8&0&UID5527112#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7}"
+        ],
+        "taskbarPanel": [
+          {
+            "kind": "cpu",
+            "devices": [
+              {
+                "tab": "",
+                "chosen": false,
+                "options": [
+                  {
+                    "key": "cpu",
+                    "on": true,
+                    "cut": false
+                  },
+                  {
+                    "key": "cpuTemperature",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "cpuClock",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "cpuPower",
+                    "on": false,
+                    "cut": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "memory",
+            "devices": [
+              {
+                "tab": "",
+                "chosen": false,
+                "options": [
+                  {
+                    "key": "memory",
+                    "on": true,
+                    "cut": false
+                  },
+                  {
+                    "key": "memoryUsed",
+                    "on": false,
+                    "cut": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "gpu",
+            "devices": [
+              {
+                "tab": "",
+                "chosen": false,
+                "options": [
+                  {
+                    "key": "gpu",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "gpuTemperature",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "gpuMemory",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "gpuClock",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "gpuPower",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "gpuFan",
+                    "on": false,
+                    "cut": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "disk",
+            "devices": [
+              {
+                "tab": "Akıllı disk gösterimi",
+                "chosen": false,
+                "options": [
+                  {
+                    "key": "disk",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "diskActive",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "diskTemperature",
+                    "on": false,
+                    "cut": false
+                  }
+                ]
+              },
+              {
+                "tab": "C:",
+                "chosen": false,
+                "options": [
+                  {
+                    "key": "disk@disk:nvme|Samsung SSD 990 PRO 2TB|2000000000000",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "diskActive@disk:nvme|Samsung SSD 990 PRO 2TB|2000000000000",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "diskTemperature@disk:nvme|Samsung SSD 990 PRO 2TB|2000000000000",
+                    "on": false,
+                    "cut": false
+                  }
+                ]
+              },
+              {
+                "tab": "D: E:",
+                "chosen": false,
+                "options": [
+                  {
+                    "key": "disk@disk:sata|WDC WD40EZAZ-00SF3B0|4000000000000",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "diskActive@disk:sata|WDC WD40EZAZ-00SF3B0|4000000000000",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "diskTemperature@disk:sata|WDC WD40EZAZ-00SF3B0|4000000000000",
+                    "on": false,
+                    "cut": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "network",
+            "devices": [
+              {
+                "tab": "",
+                "chosen": false,
+                "options": [
+                  {
+                    "key": "network",
+                    "on": true,
+                    "cut": false
+                  },
+                  {
+                    "key": "network@nic:Intel(R) Wi-Fi 6E AX211 160MHz|WLAN",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "network@nic:Hyper-V Virtual Ethernet Adapter|vEthernet (WSL)",
+                    "on": false,
+                    "cut": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "other",
+            "devices": [
+              {
+                "tab": "",
+                "chosen": false,
+                "options": [
+                  {
+                    "key": "battery",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "uptime",
+                    "on": false,
+                    "cut": false
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "toasts": [],
+      "diagnosticCopy": null,
+      "diagnosticCopyReady": false,
+      "skippedRequest": {
+        "command": "watch_process",
+        "args": {
+          "action": {
+            "op": "status"
+          }
+        }
+      },
+      "performance": {
+        "devices": [
+          "cpu",
+          "memory",
+          "disk:0",
+          "disk:1",
+          "nic:1",
+          "nic:2",
+          "gpu:7001",
+          "bat:0"
+        ],
+        "hidden": [],
+        "diskOrder": "number",
+        "arranged": [],
+        "selected": "cpu",
+        "kernelTime": true,
+        "cpuMode": "overall",
+        "coreFilter": "all",
+        "overallSeries": 2,
+        "coreSeries": null,
+        "coreColumns": 0,
+        "coreRoom": [
+          0,
+          0,
+          0
+        ],
+        "coreCaption": "full",
+        "coreKinds": [
+          "p",
+          "e"
+        ],
+        "diskDetails": null
+      },
+      "star": {
+        "shown": false,
+        "remind": true
+      },
+      "history": {
+        "page": "system",
+        "follow": true,
+        "picker": false,
+        "pickerState": null,
+        "chooser": null,
+        "ranges": null,
+        "axesMoving": false,
+        "held": false,
+        "range": "Last(300000)",
+        "view": [
+          1792731564000,
+          1792731864000
+        ],
+        "extent": [
+          1792731564000,
+          1792731864000
+        ],
+        "pin": null,
+        "selection": null,
+        "mode": "moment",
+        "lanes": [
+          {
+            "id": 1,
+            "reading": "cpu",
+            "overlay": "cpuTemp",
+            "weight": 1
+          }
+        ],
+        "active": 1,
+        "points": {
+          "count": 330,
+          "bucket": 1000,
+          "keys": [
+            "battery",
+            "cpu",
+            "cpuPeak",
+            "cpuTemp",
+            "diskRead",
+            "diskWrite",
+            "gpu",
+            "memTotal",
+            "memUsed",
+            "netReceive",
+            "netSend"
+          ]
+        },
+        "frameAt": null,
+        "hover": null,
+        "tableScrollY": 0,
+        "tableScrollMax": 728
+      },
+      "sequence": 60,
+      "timestamp": 1792731865090,
+      "processIcons": 0,
+      "allocationHeadroomBytes": 2044755968,
+      "nativeWindow": {
+        "visible": true,
+        "maximized": false,
+        "topmost": false,
+        "width": 640,
+        "height": 480,
+        "viewportMatchesClient": true
+      },
+      "width": 640,
+      "height": 480,
+      "scaleFactor": 1,
+      "remSize": 16,
+      "cpuPlot": [
+        294,
+        175,
+        690,
+        239
+      ],
+      "performanceScrollY": 0,
+      "performanceCardHeight": 361,
+      "aboutScroll": {
+        "max": 281,
+        "offset": 0,
+        "canScroll": true,
+        "atEnd": false
+      },
+      "settingsScrollY": 9919,
+      "settingsTop": 0,
+      "sections": {
+        "settings": "language",
+        "components": "tray",
+        "cards": {
+          "settings": [
+            16,
+            598
+          ],
+          "components": null
+        },
+        "search": {
+          "settings": {
+            "sections": [
+              "language",
+              "startup",
+              "hotkey",
+              "privilege",
+              "motion",
+              "data",
+              "ai",
+              "rules",
+              "update"
+            ],
+            "cards": 50
+          },
+          "components": {
+            "sections": [],
+            "cards": 0
+          }
+        }
+      },
+      "pickedRows": [],
+      "watch": null,
+      "watchAction": null,
+      "lastCopy": null,
+      "tableCsv": null,
+      "caption": {
+        "keepOnTop": false,
+        "keepOnTopIsClient": false,
+        "underCaptionsDrags": true
+      },
+      "pageBar": {
+        "level": 2,
+        "tabIcons": true,
+        "pickingWindow": false,
+        "pickWindowLeftOfMore": true,
+        "tabViewport": [
+          12,
+          48,
+          388,
+          80
+        ],
+        "tabTargets": {
+          "about": [
+            348,
+            48,
+            388,
+            80
+          ],
+          "components": [
+            264,
+            48,
+            304,
+            80
+          ],
+          "history": [
+            222,
+            48,
+            262,
+            80
+          ],
+          "network": [
+            180,
+            48,
+            220,
+            80
+          ],
+          "performance": [
+            54,
+            48,
+            94,
+            80
+          ],
+          "processes": [
+            12,
+            48,
+            52,
+            80
+          ],
+          "services": [
+            96,
+            48,
+            136,
+            80
+          ],
+          "settings": [
+            306,
+            48,
+            346,
+            80
+          ],
+          "startup": [
+            138,
+            48,
+            178,
+            80
+          ]
+        },
+        "selectedTabVisible": true
+      }
+    }
+  },
+  "captures": [
+    "processes.png",
+    "performance.png",
+    "services.png",
+    "startup.png",
+    "connections.png",
+    "history.png",
+    "settings.png",
+    "about.png",
+    "welcome.png",
+    "minimum-large-text.png",
+    "minimum-welcome.png",
+    "fractional-scale.png"
+  ],
+  "unsettled": [],
+  "results": [
+    {
+      "step": 1,
+      "settled": {
+        "ms": 53,
+        "settled": true
+      }
+    },
+    {
+      "step": 2,
+      "settled": {
+        "ms": 84,
+        "settled": true
+      }
+    },
+    {
+      "step": 3,
+      "settled": {
+        "ms": 108,
+        "settled": true
+      }
+    },
+    {
+      "step": 4,
+      "settled": {
+        "ms": 98,
+        "settled": true
+      }
+    },
+    {
+      "step": 5,
+      "settled": {
+        "ms": 82,
+        "settled": true
+      }
+    },
+    {
+      "step": 6,
+      "settled": {
+        "ms": 133,
+        "settled": true
+      }
+    },
+    {
+      "step": 7,
+      "settled": {
+        "ms": 99,
+        "settled": true
+      }
+    },
+    {
+      "step": 8,
+      "settled": {
+        "ms": 60,
+        "settled": true
+      }
+    },
+    {
+      "step": 9,
+      "label": "welcome",
+      "settled": {
+        "ms": 85,
+        "settled": true
+      },
+      "inspect": {
+        "event": "ui-layout",
+        "label": "welcome",
+        "page": "about",
+        "device": "cpu",
+        "vitals": {
+          "targetVisible": false,
+          "items": 0,
+          "height": 0,
+          "target": 0,
+          "pageHeight": 663,
+          "requiredHeight": 503,
+          "settled": true,
+          "activeCharts": 0
+        },
+        "visibility": {
+          "enabled": false,
+          "pids": []
+        },
+        "processTree": {
+          "view": "apps",
+          "visibleRows": 0,
+          "visibleChildren": 0,
+          "expandedParents": 0,
+          "searching": false,
+          "titles": [],
+          "heldOrder": false,
+          "selectedInView": null
+        },
+        "selectedRow": null,
+        "animations": {
+          "ui": false,
+          "window": false,
+          "charts": "Off"
+        },
+        "cpuTemperatureHistory": {
+          "recentSamples": 0,
+          "recentMissing": 0,
+          "last": null
+        },
+        "systemBackdrop": true,
+        "backgroundAlpha": 0,
+        "graphics": {
+          "softwareRequested": false,
+          "software": false,
+          "requestedAdapter": "auto",
+          "adapter": {
+            "vendorId": 5140,
+            "deviceId": 140,
+            "subSysId": 0,
+            "pci": [
+              0,
+              22048,
+              57543
+            ]
+          }
+        },
+        "userGroups": {
+          "mode": "auto",
+          "grouped": false,
+          "users": 1,
+          "headings": []
+        },
+        "dialog": {
+          "kind": "onboarding",
+          "title": "Karşılama rehberi",
+          "step": 0,
+          "stepScrollY": 0,
+          "ready": true,
+          "hasError": false,
+          "identity": null,
+          "allPrivileges": null,
+          "identitySummary": null,
+          "failureKind": null,
+          "settled": true,
+          "centered": true,
+          "top": 86.5,
+          "height": 607,
+          "scrollY": 0
+        },
+        "tray": {
+          "visible": false,
+          "panel": false,
+          "samplingShown": true,
+          "cutScrolls": false,
+          "cutEnd": false
+        },
+        "monitors": {
+          "desktop": null,
+          "taskbar": null,
+          "taskbarStyle": "labels",
+          "taskbarSize": "medium",
+          "taskbarRows": 2,
+          "taskbarColored": false,
+          "taskbarOpacity": 100,
+          "taskbarFormat": {
+            "brief": false,
+            "megabytes": false,
+            "decimals": "auto",
+            "bare": false,
+            "average": 1
+          },
+          "taskbarValues": [],
+          "taskbarNames": {},
+          "taskbarSwapped": [],
+          "taskbarLabels": [],
+          "taskbarCut": [],
+          "taskbarLit": null,
+          "naming": null,
+          "kinds": {
+            "desktop": [
+              "cpu",
+              "memory",
+              "gpu",
+              "disk",
+              "network",
+              "other"
+            ],
+            "taskbar": [
+              "cpu",
+              "memory",
+              "gpu",
+              "disk",
+              "network",
+              "other"
+            ]
+          },
+          "taskbarMetrics": [
+            "cpu",
+            "memory",
+            "network"
+          ],
+          "thresholds": {},
+          "taskbarDisplay": "",
+          "taskbarFont": "",
+          "taskbarOn": null,
+          "displays": [
+            "\\\\?\\DISPLAY#MSH062E#5&1a097cd8&0&UID5527112#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7}"
+          ],
+          "taskbarPanel": [
+            {
+              "kind": "cpu",
+              "devices": [
+                {
+                  "tab": "",
+                  "chosen": false,
+                  "options": [
+                    {
+                      "key": "cpu",
+                      "on": true,
+                      "cut": false
+                    },
+                    {
+                      "key": "cpuTemperature",
+                      "on": false,
+                      "cut": false
+                    },
+                    {
+                      "key": "cpuClock",
+                      "on": false,
+                      "cut": false
+                    },
+                    {
+                      "key": "cpuPower",
+                      "on": false,
+                      "cut": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "kind": "memory",
+              "devices": [
+                {
+                  "tab": "",
+                  "chosen": false,
+                  "options": [
+                    {
+                      "key": "memory",
+                      "on": true,
+                      "cut": false
+                    },
+                    {
+                      "key": "memoryUsed",
+                      "on": false,
+                      "cut": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "kind": "gpu",
+              "devices": [
+                {
+                  "tab": "",
+                  "chosen": false,
+                  "options": [
+                    {
+                      "key": "gpu",
+                      "on": false,
+                      "cut": false
+                    },
+                    {
+                      "key": "gpuTemperature",
+                      "on": false,
+                      "cut": false
+                    },
+                    {
+                      "key": "gpuMemory",
+                      "on": false,
+                      "cut": false
+                    },
+                    {
+                      "key": "gpuClock",
+                      "on": false,
+                      "cut": false
+                    },
+                    {
+                      "key": "gpuPower",
+                      "on": false,
+                      "cut": false
+                    },
+                    {
+                      "key": "gpuFan",
+                      "on": false,
+                      "cut": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "kind": "disk",
+              "devices": [
+                {
+                  "tab": "Akıllı disk gösterimi",
+                  "chosen": false,
+                  "options": [
+                    {
+                      "key": "disk",
+                      "on": false,
+                      "cut": false
+                    },
+                    {
+                      "key": "diskActive",
+                      "on": false,
+                      "cut": false
+                    },
+                    {
+                      "key": "diskTemperature",
+                      "on": false,
+                      "cut": false
+                    }
+                  ]
+                },
+                {
+                  "tab": "C:",
+                  "chosen": false,
+                  "options": [
+                    {
+                      "key": "disk@disk:nvme|Samsung SSD 990 PRO 2TB|2000000000000",
+                      "on": false,
+                      "cut": false
+                    },
+                    {
+                      "key": "diskActive@disk:nvme|Samsung SSD 990 PRO 2TB|2000000000000",
+                      "on": false,
+                      "cut": false
+                    },
+                    {
+                      "key": "diskTemperature@disk:nvme|Samsung SSD 990 PRO 2TB|2000000000000",
+                      "on": false,
+                      "cut": false
+                    }
+                  ]
+                },
+                {
+                  "tab": "D: E:",
+                  "chosen": false,
+                  "options": [
+                    {
+                      "key": "disk@disk:sata|WDC WD40EZAZ-00SF3B0|4000000000000",
+                      "on": false,
+                      "cut": false
+                    },
+                    {
+                      "key": "diskActive@disk:sata|WDC WD40EZAZ-00SF3B0|4000000000000",
+                      "on": false,
+                      "cut": false
+                    },
+                    {
+                      "key": "diskTemperature@disk:sata|WDC WD40EZAZ-00SF3B0|4000000000000",
+                      "on": false,
+                      "cut": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "kind": "network",
+              "devices": [
+                {
+                  "tab": "",
+                  "chosen": false,
+                  "options": [
+                    {
+                      "key": "network",
+                      "on": true,
+                      "cut": false
+                    },
+                    {
+                      "key": "network@nic:Intel(R) Wi-Fi 6E AX211 160MHz|WLAN",
+                      "on": false,
+                      "cut": false
+                    },
+                    {
+                      "key": "network@nic:Hyper-V Virtual Ethernet Adapter|vEthernet (WSL)",
+                      "on": false,
+                      "cut": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "kind": "other",
+              "devices": [
+                {
+                  "tab": "",
+                  "chosen": false,
+                  "options": [
+                    {
+                      "key": "battery",
+                      "on": false,
+                      "cut": false
+                    },
+                    {
+                      "key": "uptime",
+                      "on": false,
+                      "cut": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "toasts": [],
+        "diagnosticCopy": null,
+        "diagnosticCopyReady": false,
+        "skippedRequest": {
+          "command": "watch_process",
+          "args": {
+            "action": {
+              "op": "status"
+            }
+          }
+        },
+        "performance": {
+          "devices": [
+            "cpu",
+            "memory",
+            "disk:0",
+            "disk:1",
+            "nic:1",
+            "nic:2",
+            "gpu:7001",
+            "bat:0"
+          ],
+          "hidden": [],
+          "diskOrder": "number",
+          "arranged": [],
+          "selected": "cpu",
+          "kernelTime": true,
+          "cpuMode": "overall",
+          "coreFilter": "all",
+          "overallSeries": 2,
+          "coreSeries": null,
+          "coreColumns": 0,
+          "coreRoom": [
+            0,
+            0,
+            0
+          ],
+          "coreCaption": "full",
+          "coreKinds": [
+            "p",
+            "e"
+          ],
+          "diskDetails": null
+        },
+        "star": {
+          "shown": false,
+          "remind": true
+        },
+        "history": {
+          "page": "system",
+          "follow": true,
+          "picker": false,
+          "pickerState": null,
+          "chooser": null,
+          "ranges": null,
+          "axesMoving": false,
+          "held": false,
+          "range": "Last(300000)",
+          "view": [
+            1792731564000,
+            1792731864000
+          ],
+          "extent": [
+            1792731564000,
+            1792731864000
+          ],
+          "pin": null,
+          "selection": null,
+          "mode": "moment",
+          "lanes": [
+            {
+              "id": 1,
+              "reading": "cpu",
+              "overlay": "cpuTemp",
+              "weight": 1
+            }
+          ],
+          "active": 1,
+          "points": {
+            "count": 330,
+            "bucket": 1000,
+            "keys": [
+              "battery",
+              "cpu",
+              "cpuPeak",
+              "cpuTemp",
+              "diskRead",
+              "diskWrite",
+              "gpu",
+              "memTotal",
+              "memUsed",
+              "netReceive",
+              "netSend"
+            ]
+          },
+          "frameAt": null,
+          "hover": null,
+          "tableScrollY": 0,
+          "tableScrollMax": 728
+        },
+        "sequence": 60,
+        "timestamp": 1792731865090,
+        "processIcons": 0,
+        "allocationHeadroomBytes": 2035224576,
+        "nativeWindow": {
+          "visible": true,
+          "maximized": false,
+          "topmost": false,
+          "width": 1028,
+          "height": 780,
+          "viewportMatchesClient": true
+        },
+        "width": 1028,
+        "height": 780,
+        "scaleFactor": 1,
+        "remSize": 16,
+        "cpuPlot": [
+          294,
+          175,
+          690,
+          239
+        ],
+        "performanceScrollY": 0,
+        "performanceCardHeight": 661,
+        "aboutScroll": {
+          "max": 281,
+          "offset": 0,
+          "canScroll": true,
+          "atEnd": false
+        },
+        "settingsScrollY": 4566,
+        "settingsTop": 0,
+        "sections": {
+          "settings": "language",
+          "components": "tray",
+          "cards": {
+            "settings": [
+              250,
+              752
+            ],
+            "components": null
+          },
+          "search": {
+            "settings": {
+              "sections": [
+                "language",
+                "startup",
+                "hotkey",
+                "privilege",
+                "motion",
+                "data",
+                "ai",
+                "rules",
+                "update"
+              ],
+              "cards": 50
+            },
+            "components": {
+              "sections": [],
+              "cards": 0
+            }
+          }
+        },
+        "pickedRows": [],
+        "watch": null,
+        "watchAction": null,
+        "lastCopy": null,
+        "tableCsv": null,
+        "caption": {
+          "keepOnTop": false,
+          "keepOnTopIsClient": false,
+          "underCaptionsDrags": true
+        },
+        "pageBar": {
+          "level": 0,
+          "tabIcons": false,
+          "pickingWindow": false,
+          "pickWindowLeftOfMore": true,
+          "tabViewport": [
+            12,
+            48,
+            728,
+            80
+          ],
+          "tabTargets": {
+            "about": [
+              649,
+              48,
+              728,
+              80
+            ],
+            "components": [
+              499,
+              48,
+              579,
+              80
+            ],
+            "history": [
+              430,
+              48,
+              497,
+              80
+            ],
+            "network": [
+              341,
+              48,
+              428,
+              80
+            ],
+            "performance": [
+              84,
+              48,
+              175,
+              80
+            ],
+            "processes": [
+              12,
+              48,
+              82,
+              80
+            ],
+            "services": [
+              177,
+              48,
+              258,
+              80
+            ],
+            "settings": [
+              581,
+              48,
+              647,
+              80
+            ],
+            "startup": [
+              260,
+              48,
+              339,
+              80
+            ]
+          },
+          "selectedTabVisible": true
+        }
+      }
+    },
+    {
+      "step": 10,
+      "settled": {
+        "ms": 65,
+        "settled": true
+      }
+    },
+    {
+      "step": 11,
+      "label": "minimum-welcome",
+      "settled": {
+        "ms": 73,
+        "settled": true
+      },
+      "inspect": {
+        "event": "ui-layout",
+        "label": "minimum-welcome",
+        "page": "settings",
+        "device": "cpu",
+        "vitals": {
+          "targetVisible": false,
+          "items": 0,
+          "height": 0,
+          "target": 0,
+          "pageHeight": 354,
+          "requiredHeight": 522.142333984375,
+          "settled": true,
+          "activeCharts": 0
+        },
+        "visibility": {
+          "enabled": false,
+          "pids": []
+        },
+        "processTree": {
+          "view": "apps",
+          "visibleRows": 0,
+          "visibleChildren": 0,
+          "expandedParents": 0,
+          "searching": false,
+          "titles": [],
+          "heldOrder": false,
+          "selectedInView": null
+        },
+        "selectedRow": null,
+        "animations": {
+          "ui": false,
+          "window": false,
+          "charts": "Off"
+        },
+        "cpuTemperatureHistory": {
+          "recentSamples": 0,
+          "recentMissing": 0,
+          "last": null
+        },
+        "systemBackdrop": true,
+        "backgroundAlpha": 0,
+        "graphics": {
+          "softwareRequested": false,
+          "software": false,
+          "requestedAdapter": "auto",
+          "adapter": {
+            "vendorId": 5140,
+            "deviceId": 140,
+            "subSysId": 0,
+            "pci": [
+              0,
+              22048,
+              57543
+            ]
+          }
+        },
+        "userGroups": {
+          "mode": "auto",
+          "grouped": false,
+          "users": 1,
+          "headings": []
+        },
+        "dialog": {
+          "kind": "onboarding",
+          "title": "Karşılama rehberi",
+          "step": 0,
+          "stepScrollY": 172,
+          "ready": true,
+          "hasError": false,
+          "identity": null,
+          "allPrivileges": null,
+          "identitySummary": null,
+          "failureKind": null,
+          "settled": true,
+          "centered": true,
+          "top": 36.5,
+          "height": 407,
+          "scrollY": 0
+        },
+        "tray": {
+          "visible": false,
+          "panel": false,
+          "samplingShown": true,
+          "cutScrolls": false,
+          "cutEnd": false
+        },
+        "monitors": {
+          "desktop": null,
+          "taskbar": null,
+          "taskbarStyle": "labels",
+          "taskbarSize": "medium",
+          "taskbarRows": 2,
+          "taskbarColored": false,
+          "taskbarOpacity": 100,
+          "taskbarFormat": {
+            "brief": false,
+            "megabytes": false,
+            "decimals": "auto",
+            "bare": false,
+            "average": 1
+          },
+          "taskbarValues": [],
+          "taskbarNames": {},
+          "taskbarSwapped": [],
+          "taskbarLabels": [],
+          "taskbarCut": [],
+          "taskbarLit": null,
+          "naming": null,
+          "kinds": {
+            "desktop": [
+              "cpu",
+              "memory",
+              "gpu",
+              "disk",
+              "network",
+              "other"
+            ],
+            "taskbar": [
+              "cpu",
+              "memory",
+              "gpu",
+              "disk",
+              "network",
+              "other"
+            ]
+          },
+          "taskbarMetrics": [
+            "cpu",
+            "memory",
+            "network"
+          ],
+          "thresholds": {},
+          "taskbarDisplay": "",
+          "taskbarFont": "",
+          "taskbarOn": null,
+          "displays": [
+            "\\\\?\\DISPLAY#MSH062E#5&1a097cd8&0&UID5527112#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7}"
+          ],
+          "taskbarPanel": [
+            {
+              "kind": "cpu",
+              "devices": [
+                {
+                  "tab": "",
+                  "chosen": false,
+                  "options": [
+                    {
+                      "key": "cpu",
+                      "on": true,
+                      "cut": false
+                    },
+                    {
+                      "key": "cpuTemperature",
+                      "on": false,
+                      "cut": false
+                    },
+                    {
+                      "key": "cpuClock",
+                      "on": false,
+                      "cut": false
+                    },
+                    {
+                      "key": "cpuPower",
+                      "on": false,
+                      "cut": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "kind": "memory",
+              "devices": [
+                {
+                  "tab": "",
+                  "chosen": false,
+                  "options": [
+                    {
+                      "key": "memory",
+                      "on": true,
+                      "cut": false
+                    },
+                    {
+                      "key": "memoryUsed",
+                      "on": false,
+                      "cut": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "kind": "gpu",
+              "devices": [
+                {
+                  "tab": "",
+                  "chosen": false,
+                  "options": [
+                    {
+                      "key": "gpu",
+                      "on": false,
+                      "cut": false
+                    },
+                    {
+                      "key": "gpuTemperature",
+                      "on": false,
+                      "cut": false
+                    },
+                    {
+                      "key": "gpuMemory",
+                      "on": false,
+                      "cut": false
+                    },
+                    {
+                      "key": "gpuClock",
+                      "on": false,
+                      "cut": false
+                    },
+                    {
+                      "key": "gpuPower",
+                      "on": false,
+                      "cut": false
+                    },
+                    {
+                      "key": "gpuFan",
+                      "on": false,
+                      "cut": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "kind": "disk",
+              "devices": [
+                {
+                  "tab": "Akıllı disk gösterimi",
+                  "chosen": false,
+                  "options": [
+                    {
+                      "key": "disk",
+                      "on": false,
+                      "cut": false
+                    },
+                    {
+                      "key": "diskActive",
+                      "on": false,
+                      "cut": false
+                    },
+                    {
+                      "key": "diskTemperature",
+                      "on": false,
+                      "cut": false
+                    }
+                  ]
+                },
+                {
+                  "tab": "C:",
+                  "chosen": false,
+                  "options": [
+                    {
+                      "key": "disk@disk:nvme|Samsung SSD 990 PRO 2TB|2000000000000",
+                      "on": false,
+                      "cut": false
+                    },
+                    {
+                      "key": "diskActive@disk:nvme|Samsung SSD 990 PRO 2TB|2000000000000",
+                      "on": false,
+                      "cut": false
+                    },
+                    {
+                      "key": "diskTemperature@disk:nvme|Samsung SSD 990 PRO 2TB|2000000000000",
+                      "on": false,
+                      "cut": false
+                    }
+                  ]
+                },
+                {
+                  "tab": "D: E:",
+                  "chosen": false,
+                  "options": [
+                    {
+                      "key": "disk@disk:sata|WDC WD40EZAZ-00SF3B0|4000000000000",
+                      "on": false,
+                      "cut": false
+                    },
+                    {
+                      "key": "diskActive@disk:sata|WDC WD40EZAZ-00SF3B0|4000000000000",
+                      "on": false,
+                      "cut": false
+                    },
+                    {
+                      "key": "diskTemperature@disk:sata|WDC WD40EZAZ-00SF3B0|4000000000000",
+                      "on": false,
+                      "cut": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "kind": "network",
+              "devices": [
+                {
+                  "tab": "",
+                  "chosen": false,
+                  "options": [
+                    {
+                      "key": "network",
+                      "on": true,
+                      "cut": false
+                    },
+                    {
+                      "key": "network@nic:Intel(R) Wi-Fi 6E AX211 160MHz|WLAN",
+                      "on": false,
+                      "cut": false
+                    },
+                    {
+                      "key": "network@nic:Hyper-V Virtual Ethernet Adapter|vEthernet (WSL)",
+                      "on": false,
+                      "cut": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "kind": "other",
+              "devices": [
+                {
+                  "tab": "",
+                  "chosen": false,
+                  "options": [
+                    {
+                      "key": "battery",
+                      "on": false,
+                      "cut": false
+                    },
+                    {
+                      "key": "uptime",
+                      "on": false,
+                      "cut": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "toasts": [],
+        "diagnosticCopy": null,
+        "diagnosticCopyReady": false,
+        "skippedRequest": {
+          "command": "watch_process",
+          "args": {
+            "action": {
+              "op": "status"
+            }
+          }
+        },
+        "performance": {
+          "devices": [
+            "cpu",
+            "memory",
+            "disk:0",
+            "disk:1",
+            "nic:1",
+            "nic:2",
+            "gpu:7001",
+            "bat:0"
+          ],
+          "hidden": [],
+          "diskOrder": "number",
+          "arranged": [],
+          "selected": "cpu",
+          "kernelTime": true,
+          "cpuMode": "overall",
+          "coreFilter": "all",
+          "overallSeries": 2,
+          "coreSeries": null,
+          "coreColumns": 0,
+          "coreRoom": [
+            0,
+            0,
+            0
+          ],
+          "coreCaption": "full",
+          "coreKinds": [
+            "p",
+            "e"
+          ],
+          "diskDetails": null
+        },
+        "star": {
+          "shown": false,
+          "remind": true
+        },
+        "history": {
+          "page": "system",
+          "follow": true,
+          "picker": false,
+          "pickerState": null,
+          "chooser": null,
+          "ranges": null,
+          "axesMoving": false,
+          "held": false,
+          "range": "Last(300000)",
+          "view": [
+            1792731564000,
+            1792731864000
+          ],
+          "extent": [
+            1792731564000,
+            1792731864000
+          ],
+          "pin": null,
+          "selection": null,
+          "mode": "moment",
+          "lanes": [
+            {
+              "id": 1,
+              "reading": "cpu",
+              "overlay": "cpuTemp",
+              "weight": 1
+            }
+          ],
+          "active": 1,
+          "points": {
+            "count": 330,
+            "bucket": 1000,
+            "keys": [
+              "battery",
+              "cpu",
+              "cpuPeak",
+              "cpuTemp",
+              "diskRead",
+              "diskWrite",
+              "gpu",
+              "memTotal",
+              "memUsed",
+              "netReceive",
+              "netSend"
+            ]
+          },
+          "frameAt": null,
+          "hover": null,
+          "tableScrollY": 0,
+          "tableScrollMax": 728
+        },
+        "sequence": 60,
+        "timestamp": 1792731865090,
+        "processIcons": 0,
+        "allocationHeadroomBytes": 2044755968,
+        "nativeWindow": {
+          "visible": true,
+          "maximized": false,
+          "topmost": false,
+          "width": 640,
+          "height": 480,
+          "viewportMatchesClient": true
+        },
+        "width": 640,
+        "height": 480,
+        "scaleFactor": 1,
+        "remSize": 16,
+        "cpuPlot": [
+          294,
+          175,
+          690,
+          239
+        ],
+        "performanceScrollY": 0,
+        "performanceCardHeight": 361,
+        "aboutScroll": {
+          "max": 281,
+          "offset": 0,
+          "canScroll": true,
+          "atEnd": false
+        },
+        "settingsScrollY": 9919,
+        "settingsTop": 0,
+        "sections": {
+          "settings": "language",
+          "components": "tray",
+          "cards": {
+            "settings": [
+              16,
+              598
+            ],
+            "components": null
+          },
+          "search": {
+            "settings": {
+              "sections": [
+                "language",
+                "startup",
+                "hotkey",
+                "privilege",
+                "motion",
+                "data",
+                "ai",
+                "rules",
+                "update"
+              ],
+              "cards": 50
+            },
+            "components": {
+              "sections": [],
+              "cards": 0
+            }
+          }
+        },
+        "pickedRows": [],
+        "watch": null,
+        "watchAction": null,
+        "lastCopy": null,
+        "tableCsv": null,
+        "caption": {
+          "keepOnTop": false,
+          "keepOnTopIsClient": false,
+          "underCaptionsDrags": true
+        },
+        "pageBar": {
+          "level": 2,
+          "tabIcons": true,
+          "pickingWindow": false,
+          "pickWindowLeftOfMore": true,
+          "tabViewport": [
+            12,
+            48,
+            388,
+            80
+          ],
+          "tabTargets": {
+            "about": [
+              348,
+              48,
+              388,
+              80
+            ],
+            "components": [
+              264,
+              48,
+              304,
+              80
+            ],
+            "history": [
+              222,
+              48,
+              262,
+              80
+            ],
+            "network": [
+              180,
+              48,
+              220,
+              80
+            ],
+            "performance": [
+              54,
+              48,
+              94,
+              80
+            ],
+            "processes": [
+              12,
+              48,
+              52,
+              80
+            ],
+            "services": [
+              96,
+              48,
+              136,
+              80
+            ],
+            "settings": [
+              306,
+              48,
+              346,
+              80
+            ],
+            "startup": [
+              138,
+              48,
+              178,
+              80
+            ]
+          },
+          "selectedTabVisible": true
+        }
+      }
+    },
+    {
+      "step": 12,
+      "settled": {
+        "ms": 76,
+        "settled": true
+      }
+    }
+  ],
+  "failures": [],
+  "events": [
+    {
+      "event": "started",
+      "jobCommitLimit": 2147483648,
+      "logicalSize": true,
+      "performanceCoreAffinity": null,
+      "pid": 2348,
+      "powerThrottling": false,
+      "priorityClass": 16384,
+      "unixMs": 1796669113352
+    },
+    {
+      "adapters": [
+        {
+          "dedicatedBytes": 0,
+          "luid": "0x00000000_0x000069C4",
+          "name": "Microsoft Basic Render Driver"
+        },
+        {
+          "dedicatedBytes": 0,
+          "luid": "0x00000000_0x00006A55",
+          "name": "Microsoft Basic Render Driver"
+        }
+      ],
+      "event": "hardware"
+    },
+    {
+      "atMs": 524,
+      "dpi": 96,
+      "event": "shown",
+      "height": 780,
+      "hwnd": 589994,
+      "pid": 2348,
+      "uiThread": 9540,
+      "width": 1028
+    },
+    {
+      "atMs": 525.2943,
+      "event": "sample",
+      "gpu": null,
+      "observedProcesses": [],
+      "peakJobCommit": 43659264,
+      "processes": [
+        {
+          "cpuCycles": 1041638251,
+          "cpuMs": 375,
+          "created": 134411427133415620,
+          "gdiObjects": 49,
+          "handles": 403,
+          "peakPrivateBytes": 42164224,
+          "pid": 2348,
+          "privateBytes": 41492480,
+          "privateWorkingSet": 30281728,
+          "userObjects": 15,
+          "workingSet": 76644352
+        },
+        {
+          "cpuCycles": 25022583,
+          "cpuMs": 0,
+          "created": 134411427133544000,
+          "gdiObjects": 10,
+          "handles": 100,
+          "peakPrivateBytes": 1642496,
+          "pid": 4364,
+          "privateBytes": 1495040,
+          "privateWorkingSet": 1040384,
+          "userObjects": 3,
+          "workingSet": 8249344
+        }
+      ],
+      "system": {
+        "commitBytes": 3173335040,
+        "commitLimitBytes": 20261367808,
+        "handles": 51161,
+        "idle": 25184687500,
+        "kernel": 27597187500,
+        "physicalAvailableBytes": 14016847872,
+        "physicalTotalBytes": 17174360064,
+        "processes": 145,
+        "threads": 1232,
+        "user": 30514218750
+      },
+      "threads": null
+    },
+    {
+      "event": "ui-settled",
+      "label": "start",
+      "settled": true,
+      "ms": 52
+    },
+    {
+      "atMs": 1028.9986,
+      "event": "sample",
+      "gpu": null,
+      "observedProcesses": [],
+      "peakJobCommit": 71733248,
+      "processes": [
+        {
+          "cpuCycles": 1439534429,
+          "cpuMs": 531.25,
+          "created": 134411427133415620,
+          "gdiObjects": 51,
+          "handles": 406,
+          "peakPrivateBytes": 70238208,
+          "pid": 2348,
+          "privateBytes": 68489216,
+          "privateWorkingSet": 54341632,
+          "userObjects": 18,
+          "workingSet": 110104576
+        },
+        {
+          "cpuCycles": 25159132,
+          "cpuMs": 0,
+          "created": 134411427133544000,
+          "gdiObjects": 10,
+          "handles": 100,
+          "peakPrivateBytes": 1642496,
+          "pid": 4364,
+          "privateBytes": 1495040,
+          "privateWorkingSet": 1040384,
+          "userObjects": 3,
+          "workingSet": 8249344
+        }
+      ],
+      "system": {
+        "commitBytes": 3196837888,
+        "commitLimitBytes": 20261367808,
+        "handles": 51187,
+        "idle": 25202343750,
+        "kernel": 27615625000,
+        "physicalAvailableBytes": 13989236736,
+        "physicalTotalBytes": 17174360064,
+        "processes": 145,
+        "threads": 1234,
+        "user": 30515781250
+      },
+      "threads": null
+    },
+    {
+      "event": "ui-settled",
+      "label": "step-1",
+      "settled": true,
+      "ms": 53
+    },
+    {
+      "atMs": 1532.3651,
+      "event": "sample",
+      "gpu": null,
+      "observedProcesses": [],
+      "peakJobCommit": 71733248,
+      "processes": [
+        {
+          "cpuCycles": 1445508863,
+          "cpuMs": 531.25,
+          "created": 134411427133415620,
+          "gdiObjects": 51,
+          "handles": 406,
+          "peakPrivateBytes": 70238208,
+          "pid": 2348,
+          "privateBytes": 59813888,
+          "privateWorkingSet": 45666304,
+          "userObjects": 18,
+          "workingSet": 101429248
+        },
+        {
+          "cpuCycles": 25159132,
+          "cpuMs": 0,
+          "created": 134411427133544000,
+          "gdiObjects": 10,
+          "handles": 100,
+          "peakPrivateBytes": 1642496,
+          "pid": 4364,
+          "privateBytes": 1495040,
+          "privateWorkingSet": 1040384,
+          "userObjects": 3,
+          "workingSet": 8249344
+        }
+      ],
+      "system": {
+        "commitBytes": 3194187776,
+        "commitLimitBytes": 20261367808,
+        "handles": 51744,
+        "idle": 25221406250,
+        "kernel": 27635156250,
+        "physicalAvailableBytes": 13992689664,
+        "physicalTotalBytes": 17174360064,
+        "processes": 148,
+        "threads": 1255,
+        "user": 30516250000
+      },
+      "threads": null
+    },
+    {
+      "event": "ui-settled",
+      "label": "step-2",
+      "settled": true,
+      "ms": 84
+    },
+    {
+      "event": "ui-settled",
+      "label": "step-3",
+      "settled": true,
+      "ms": 108
+    },
+    {
+      "atMs": 2035.4533,
+      "event": "sample",
+      "gpu": null,
+      "observedProcesses": [],
+      "peakJobCommit": 71733248,
+      "processes": [
+        {
+          "cpuCycles": 25159132,
+          "cpuMs": 0,
+          "created": 134411427133544000,
+          "gdiObjects": 10,
+          "handles": 100,
+          "peakPrivateBytes": 1642496,
+          "pid": 4364,
+          "privateBytes": 1495040,
+          "privateWorkingSet": 1040384,
+          "userObjects": 3,
+          "workingSet": 8249344
+        },
+        {
+          "cpuCycles": 1739447455,
+          "cpuMs": 640.625,
+          "created": 134411427133415620,
+          "gdiObjects": 51,
+          "handles": 409,
+          "peakPrivateBytes": 70238208,
+          "pid": 2348,
+          "privateBytes": 66818048,
+          "privateWorkingSet": 51347456,
+          "userObjects": 18,
+          "workingSet": 111906816
+        }
+      ],
+      "system": {
+        "commitBytes": 3201286144,
+        "commitLimitBytes": 20261367808,
+        "handles": 51157,
+        "idle": 25237031250,
+        "kernel": 27652656250,
+        "physicalAvailableBytes": 13979779072,
+        "physicalTotalBytes": 17174360064,
+        "processes": 145,
+        "threads": 1233,
+        "user": 30518750000
+      },
+      "threads": null
+    },
+    {
+      "event": "ui-settled",
+      "label": "step-4",
+      "settled": true,
+      "ms": 98
+    },
+    {
+      "event": "ui-settled",
+      "label": "step-5",
+      "settled": true,
+      "ms": 82
+    },
+    {
+      "event": "ui-settled",
+      "label": "step-6",
+      "settled": true,
+      "ms": 133
+    },
+    {
+      "atMs": 2538.8907999999997,
+      "event": "sample",
+      "gpu": null,
+      "observedProcesses": [],
+      "peakJobCommit": 109244416,
+      "processes": [
+        {
+          "cpuCycles": 2491313706,
+          "cpuMs": 953.125,
+          "created": 134411427133415620,
+          "gdiObjects": 53,
+          "handles": 411,
+          "peakPrivateBytes": 107749376,
+          "pid": 2348,
+          "privateBytes": 99598336,
+          "privateWorkingSet": 83726336,
+          "userObjects": 18,
+          "workingSet": 145268736
+        },
+        {
+          "cpuCycles": 25295422,
+          "cpuMs": 0,
+          "created": 134411427133544000,
+          "gdiObjects": 10,
+          "handles": 100,
+          "peakPrivateBytes": 1642496,
+          "pid": 4364,
+          "privateBytes": 1495040,
+          "privateWorkingSet": 1040384,
+          "userObjects": 3,
+          "workingSet": 8249344
+        }
+      ],
+      "system": {
+        "commitBytes": 3234570240,
+        "commitLimitBytes": 20261367808,
+        "handles": 51390,
+        "idle": 25250781250,
+        "kernel": 27667656250,
+        "physicalAvailableBytes": 13949988864,
+        "physicalTotalBytes": 17174360064,
+        "processes": 147,
+        "threads": 1236,
+        "user": 30523750000
+      },
+      "threads": null
+    },
+    {
+      "event": "ui-settled",
+      "label": "step-7",
+      "settled": true,
+      "ms": 99
+    },
+    {
+      "event": "ui-settled",
+      "label": "step-8",
+      "settled": true,
+      "ms": 60
+    },
+    {
+      "atMs": 3046.2205999999996,
+      "event": "sample",
+      "gpu": null,
+      "observedProcesses": [],
+      "peakJobCommit": 113410048,
+      "processes": [
+        {
+          "cpuCycles": 2912436569,
+          "cpuMs": 1171.875,
+          "created": 134411427133415620,
+          "gdiObjects": 53,
+          "handles": 415,
+          "peakPrivateBytes": 111915008,
+          "pid": 2348,
+          "privateBytes": 110616576,
+          "privateWorkingSet": 97210368,
+          "userObjects": 19,
+          "workingSet": 160649216
+        },
+        {
+          "cpuCycles": 25295422,
+          "cpuMs": 0,
+          "created": 134411427133544000,
+          "gdiObjects": 10,
+          "handles": 100,
+          "peakPrivateBytes": 1642496,
+          "pid": 4364,
+          "privateBytes": 1495040,
+          "privateWorkingSet": 1040384,
+          "userObjects": 3,
+          "workingSet": 8249344
+        }
+      ],
+      "system": {
+        "commitBytes": 3244675072,
+        "commitLimitBytes": 20261367808,
+        "handles": 51104,
+        "idle": 25266093750,
+        "kernel": 27685156250,
+        "physicalAvailableBytes": 13941403648,
+        "physicalTotalBytes": 17174360064,
+        "processes": 145,
+        "threads": 1218,
+        "user": 30526875000
+      },
+      "threads": null
+    },
+    {
+      "event": "ui-settled",
+      "label": "step-9",
+      "settled": true,
+      "ms": 85
+    },
+    {
+      "event": "ui-conditions",
+      "label": "welcome",
+      "processes": 120,
+      "intervalMs": 1000,
+      "dpiScale": 1,
+      "gpus": [
+        {
+          "id": "7001",
+          "clockMhz": 1972,
+          "clockMaxMhz": 3105,
+          "boardPowerWatts": 26.366302490234375
+        }
+      ]
+    },
+    {
+      "event": "ui-retained-frames",
+      "label": "welcome",
+      "fastFrames": 0
+    },
+    {
+      "event": "ui-chart-states",
+      "label": "welcome",
+      "charts": []
+    },
+    {
+      "event": "ui-work",
+      "label": "welcome",
+      "serializeUs": 0,
+      "backgroundGroupUs": 0,
+      "timelineUs": 211,
+      "rowsUs": 1904,
+      "rowsMaxUs": 463,
+      "rowBuilds": 12
+    },
+    {
+      "event": "ui-chart-work",
+      "label": "welcome",
+      "rasterBuilds": 3,
+      "rasterMicros": 33493,
+      "peakRasterBuildBytes": 5064252,
+      "memory": {
+        "displayedImages": 0,
+        "displayedBytes": 0,
+        "pendingTasks": 0,
+        "readyImages": 0,
+        "readyBytes": 0,
+        "reservedBytes": 0
+      }
+    },
+    {
+      "event": "ui-memory",
+      "label": "welcome",
+      "icons": {
+        "entries": 0,
+        "entryCapacity": 0,
+        "uniqueSources": 0,
+        "pinnedPngBytes": 0,
+        "encodedImages": 0,
+        "encodedImageBytes": 0,
+        "decodedImages": 0,
+        "decodedPixelBytes": 0
+      },
+      "metadata": {
+        "paths": 0,
+        "pathCapacity": 0,
+        "pendingPaths": 0,
+        "pendingBytes": 0,
+        "sourceImages": 0,
+        "sourcePngBytes": 0
+      },
+      "tables": {
+        "tables": 4,
+        "shapeActiveEntries": 0,
+        "shapeActiveCapacity": 0,
+        "shapeWarmEntries": 0,
+        "shapeWarmCapacity": 0,
+        "uniqueLineLayouts": 0,
+        "shapeRunAndGlyphCapacityBytes": 0,
+        "cellSlots": 0,
+        "nameSlots": 0,
+        "cellAndNameCapacityBytes": 0
+      },
+      "timeline": {
+        "metricSeries": 79,
+        "metricPoints": 79,
+        "metricCapacity": 316,
+        "processHistories": 120,
+        "groupHistories": 23,
+        "sharedGroupHistories": 0,
+        "usageValues": 286,
+        "usageCapacity": 1144,
+        "timestamps": 1,
+        "timestampCapacity": 4,
+        "sampleCapacityBytes": 16768
+      },
+      "recentHistory": null,
+      "snapshots": {
+        "uniqueSnapshots": 1,
+        "processRows": 120,
+        "processRowCapacityBytes": 58560,
+        "otherVectorCapacityBytes": 1688
+      }
+    },
+    {
+      "event": "ui-caption",
+      "label": "welcome",
+      "registered": 7,
+      "dragPoints": 210,
+      "actionsAreClient": false,
+      "stretchDrags": true,
+      "keepOnTopIsClient": false,
+      "underCaptionsDrags": true,
+      "minimize": true,
+      "maximize": true,
+      "close": true
+    },
+    {
+      "event": "ui-frame-duration",
+      "label": "welcome",
+      "drawP50Ms": 7.380991,
+      "drawP95Ms": 77.201407,
+      "drawP99Ms": 77.201407,
+      "drawMaxMs": 77.201407
+    },
+    {
+      "event": "ui-layout",
+      "label": "welcome",
+      "page": "about",
+      "device": "cpu",
+      "vitals": {
+        "targetVisible": false,
+        "items": 0,
+        "height": 0,
+        "target": 0,
+        "pageHeight": 663,
+        "requiredHeight": 503,
+        "settled": true,
+        "activeCharts": 0
+      },
+      "visibility": {
+        "enabled": false,
+        "pids": []
+      },
+      "processTree": {
+        "view": "apps",
+        "visibleRows": 0,
+        "visibleChildren": 0,
+        "expandedParents": 0,
+        "searching": false,
+        "titles": [],
+        "heldOrder": false,
+        "selectedInView": null
+      },
+      "selectedRow": null,
+      "animations": {
+        "ui": false,
+        "window": false,
+        "charts": "Off"
+      },
+      "cpuTemperatureHistory": {
+        "recentSamples": 0,
+        "recentMissing": 0,
+        "last": null
+      },
+      "systemBackdrop": true,
+      "backgroundAlpha": 0,
+      "graphics": {
+        "softwareRequested": false,
+        "software": false,
+        "requestedAdapter": "auto",
+        "adapter": {
+          "vendorId": 5140,
+          "deviceId": 140,
+          "subSysId": 0,
+          "pci": [
+            0,
+            22048,
+            57543
+          ]
+        }
+      },
+      "userGroups": {
+        "mode": "auto",
+        "grouped": false,
+        "users": 1,
+        "headings": []
+      },
+      "dialog": {
+        "kind": "onboarding",
+        "title": "Karşılama rehberi",
+        "step": 0,
+        "stepScrollY": 0,
+        "ready": true,
+        "hasError": false,
+        "identity": null,
+        "allPrivileges": null,
+        "identitySummary": null,
+        "failureKind": null,
+        "settled": true,
+        "centered": true,
+        "top": 86.5,
+        "height": 607,
+        "scrollY": 0
+      },
+      "tray": {
+        "visible": false,
+        "panel": false,
+        "samplingShown": true,
+        "cutScrolls": false,
+        "cutEnd": false
+      },
+      "monitors": {
+        "desktop": null,
+        "taskbar": null,
+        "taskbarStyle": "labels",
+        "taskbarSize": "medium",
+        "taskbarRows": 2,
+        "taskbarColored": false,
+        "taskbarOpacity": 100,
+        "taskbarFormat": {
+          "brief": false,
+          "megabytes": false,
+          "decimals": "auto",
+          "bare": false,
+          "average": 1
+        },
+        "taskbarValues": [],
+        "taskbarNames": {},
+        "taskbarSwapped": [],
+        "taskbarLabels": [],
+        "taskbarCut": [],
+        "taskbarLit": null,
+        "naming": null,
+        "kinds": {
+          "desktop": [
+            "cpu",
+            "memory",
+            "gpu",
+            "disk",
+            "network",
+            "other"
+          ],
+          "taskbar": [
+            "cpu",
+            "memory",
+            "gpu",
+            "disk",
+            "network",
+            "other"
+          ]
+        },
+        "taskbarMetrics": [
+          "cpu",
+          "memory",
+          "network"
+        ],
+        "thresholds": {},
+        "taskbarDisplay": "",
+        "taskbarFont": "",
+        "taskbarOn": null,
+        "displays": [
+          "\\\\?\\DISPLAY#MSH062E#5&1a097cd8&0&UID5527112#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7}"
+        ],
+        "taskbarPanel": [
+          {
+            "kind": "cpu",
+            "devices": [
+              {
+                "tab": "",
+                "chosen": false,
+                "options": [
+                  {
+                    "key": "cpu",
+                    "on": true,
+                    "cut": false
+                  },
+                  {
+                    "key": "cpuTemperature",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "cpuClock",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "cpuPower",
+                    "on": false,
+                    "cut": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "memory",
+            "devices": [
+              {
+                "tab": "",
+                "chosen": false,
+                "options": [
+                  {
+                    "key": "memory",
+                    "on": true,
+                    "cut": false
+                  },
+                  {
+                    "key": "memoryUsed",
+                    "on": false,
+                    "cut": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "gpu",
+            "devices": [
+              {
+                "tab": "",
+                "chosen": false,
+                "options": [
+                  {
+                    "key": "gpu",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "gpuTemperature",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "gpuMemory",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "gpuClock",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "gpuPower",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "gpuFan",
+                    "on": false,
+                    "cut": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "disk",
+            "devices": [
+              {
+                "tab": "Akıllı disk gösterimi",
+                "chosen": false,
+                "options": [
+                  {
+                    "key": "disk",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "diskActive",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "diskTemperature",
+                    "on": false,
+                    "cut": false
+                  }
+                ]
+              },
+              {
+                "tab": "C:",
+                "chosen": false,
+                "options": [
+                  {
+                    "key": "disk@disk:nvme|Samsung SSD 990 PRO 2TB|2000000000000",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "diskActive@disk:nvme|Samsung SSD 990 PRO 2TB|2000000000000",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "diskTemperature@disk:nvme|Samsung SSD 990 PRO 2TB|2000000000000",
+                    "on": false,
+                    "cut": false
+                  }
+                ]
+              },
+              {
+                "tab": "D: E:",
+                "chosen": false,
+                "options": [
+                  {
+                    "key": "disk@disk:sata|WDC WD40EZAZ-00SF3B0|4000000000000",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "diskActive@disk:sata|WDC WD40EZAZ-00SF3B0|4000000000000",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "diskTemperature@disk:sata|WDC WD40EZAZ-00SF3B0|4000000000000",
+                    "on": false,
+                    "cut": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "network",
+            "devices": [
+              {
+                "tab": "",
+                "chosen": false,
+                "options": [
+                  {
+                    "key": "network",
+                    "on": true,
+                    "cut": false
+                  },
+                  {
+                    "key": "network@nic:Intel(R) Wi-Fi 6E AX211 160MHz|WLAN",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "network@nic:Hyper-V Virtual Ethernet Adapter|vEthernet (WSL)",
+                    "on": false,
+                    "cut": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "other",
+            "devices": [
+              {
+                "tab": "",
+                "chosen": false,
+                "options": [
+                  {
+                    "key": "battery",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "uptime",
+                    "on": false,
+                    "cut": false
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "toasts": [],
+      "diagnosticCopy": null,
+      "diagnosticCopyReady": false,
+      "skippedRequest": {
+        "command": "watch_process",
+        "args": {
+          "action": {
+            "op": "status"
+          }
+        }
+      },
+      "performance": {
+        "devices": [
+          "cpu",
+          "memory",
+          "disk:0",
+          "disk:1",
+          "nic:1",
+          "nic:2",
+          "gpu:7001",
+          "bat:0"
+        ],
+        "hidden": [],
+        "diskOrder": "number",
+        "arranged": [],
+        "selected": "cpu",
+        "kernelTime": true,
+        "cpuMode": "overall",
+        "coreFilter": "all",
+        "overallSeries": 2,
+        "coreSeries": null,
+        "coreColumns": 0,
+        "coreRoom": [
+          0,
+          0,
+          0
+        ],
+        "coreCaption": "full",
+        "coreKinds": [
+          "p",
+          "e"
+        ],
+        "diskDetails": null
+      },
+      "star": {
+        "shown": false,
+        "remind": true
+      },
+      "history": {
+        "page": "system",
+        "follow": true,
+        "picker": false,
+        "pickerState": null,
+        "chooser": null,
+        "ranges": null,
+        "axesMoving": false,
+        "held": false,
+        "range": "Last(300000)",
+        "view": [
+          1792731564000,
+          1792731864000
+        ],
+        "extent": [
+          1792731564000,
+          1792731864000
+        ],
+        "pin": null,
+        "selection": null,
+        "mode": "moment",
+        "lanes": [
+          {
+            "id": 1,
+            "reading": "cpu",
+            "overlay": "cpuTemp",
+            "weight": 1
+          }
+        ],
+        "active": 1,
+        "points": {
+          "count": 330,
+          "bucket": 1000,
+          "keys": [
+            "battery",
+            "cpu",
+            "cpuPeak",
+            "cpuTemp",
+            "diskRead",
+            "diskWrite",
+            "gpu",
+            "memTotal",
+            "memUsed",
+            "netReceive",
+            "netSend"
+          ]
+        },
+        "frameAt": null,
+        "hover": null,
+        "tableScrollY": 0,
+        "tableScrollMax": 728
+      },
+      "sequence": 60,
+      "timestamp": 1792731865090,
+      "processIcons": 0,
+      "allocationHeadroomBytes": 2035224576,
+      "nativeWindow": {
+        "visible": true,
+        "maximized": false,
+        "topmost": false,
+        "width": 1028,
+        "height": 780,
+        "viewportMatchesClient": true
+      },
+      "width": 1028,
+      "height": 780,
+      "scaleFactor": 1,
+      "remSize": 16,
+      "cpuPlot": [
+        294,
+        175,
+        690,
+        239
+      ],
+      "performanceScrollY": 0,
+      "performanceCardHeight": 661,
+      "aboutScroll": {
+        "max": 281,
+        "offset": 0,
+        "canScroll": true,
+        "atEnd": false
+      },
+      "settingsScrollY": 4566,
+      "settingsTop": 0,
+      "sections": {
+        "settings": "language",
+        "components": "tray",
+        "cards": {
+          "settings": [
+            250,
+            752
+          ],
+          "components": null
+        },
+        "search": {
+          "settings": {
+            "sections": [
+              "language",
+              "startup",
+              "hotkey",
+              "privilege",
+              "motion",
+              "data",
+              "ai",
+              "rules",
+              "update"
+            ],
+            "cards": 50
+          },
+          "components": {
+            "sections": [],
+            "cards": 0
+          }
+        }
+      },
+      "pickedRows": [],
+      "watch": null,
+      "watchAction": null,
+      "lastCopy": null,
+      "tableCsv": null,
+      "caption": {
+        "keepOnTop": false,
+        "keepOnTopIsClient": false,
+        "underCaptionsDrags": true
+      },
+      "pageBar": {
+        "level": 0,
+        "tabIcons": false,
+        "pickingWindow": false,
+        "pickWindowLeftOfMore": true,
+        "tabViewport": [
+          12,
+          48,
+          728,
+          80
+        ],
+        "tabTargets": {
+          "about": [
+            649,
+            48,
+            728,
+            80
+          ],
+          "components": [
+            499,
+            48,
+            579,
+            80
+          ],
+          "history": [
+            430,
+            48,
+            497,
+            80
+          ],
+          "network": [
+            341,
+            48,
+            428,
+            80
+          ],
+          "performance": [
+            84,
+            48,
+            175,
+            80
+          ],
+          "processes": [
+            12,
+            48,
+            82,
+            80
+          ],
+          "services": [
+            177,
+            48,
+            258,
+            80
+          ],
+          "settings": [
+            581,
+            48,
+            647,
+            80
+          ],
+          "startup": [
+            260,
+            48,
+            339,
+            80
+          ]
+        },
+        "selectedTabVisible": true
+      }
+    },
+    {
+      "event": "ui-render-counts",
+      "label": "welcome",
+      "desktop": 18,
+      "chartTicks": 0,
+      "sort": null,
+      "descending": false
+    },
+    {
+      "dpi": 96,
+      "event": "resized",
+      "height": 480,
+      "qpc100ns": 14562588599,
+      "width": 640
+    },
+    {
+      "atMs": 3572.2176,
+      "event": "sample",
+      "gpu": null,
+      "observedProcesses": [],
+      "peakJobCommit": 114315264,
+      "processes": [
+        {
+          "cpuCycles": 3148598837,
+          "cpuMs": 1265.625,
+          "created": 134411427133415620,
+          "gdiObjects": 53,
+          "handles": 415,
+          "peakPrivateBytes": 112820224,
+          "pid": 2348,
+          "privateBytes": 99794944,
+          "privateWorkingSet": 86794240,
+          "userObjects": 19,
+          "workingSet": 143474688
+        },
+        {
+          "cpuCycles": 25295422,
+          "cpuMs": 0,
+          "created": 134411427133544000,
+          "gdiObjects": 10,
+          "handles": 100,
+          "peakPrivateBytes": 1642496,
+          "pid": 4364,
+          "privateBytes": 1495040,
+          "privateWorkingSet": 1040384,
+          "userObjects": 3,
+          "workingSet": 8249344
+        }
+      ],
+      "system": {
+        "commitBytes": 3225550848,
+        "commitLimitBytes": 20261367808,
+        "handles": 51108,
+        "idle": 25285312500,
+        "kernel": 27705000000,
+        "physicalAvailableBytes": 13954195456,
+        "physicalTotalBytes": 17174360064,
+        "processes": 145,
+        "threads": 1220,
+        "user": 30528281250
+      },
+      "threads": null
+    },
+    {
+      "event": "ui-settled",
+      "label": "step-10",
+      "settled": true,
+      "ms": 65
+    },
+    {
+      "atMs": 4075.8311000000003,
+      "event": "sample",
+      "gpu": null,
+      "observedProcesses": [],
+      "peakJobCommit": 114315264,
+      "processes": [
+        {
+          "cpuCycles": 3151358646,
+          "cpuMs": 1281.25,
+          "created": 134411427133415620,
+          "gdiObjects": 53,
+          "handles": 415,
+          "peakPrivateBytes": 112820224,
+          "pid": 2348,
+          "privateBytes": 99794944,
+          "privateWorkingSet": 86794240,
+          "userObjects": 18,
+          "workingSet": 143474688
+        },
+        {
+          "cpuCycles": 25295422,
+          "cpuMs": 0,
+          "created": 134411427133544000,
+          "gdiObjects": 10,
+          "handles": 100,
+          "peakPrivateBytes": 1642496,
+          "pid": 4364,
+          "privateBytes": 1495040,
+          "privateWorkingSet": 1040384,
+          "userObjects": 3,
+          "workingSet": 8249344
+        }
+      ],
+      "system": {
+        "commitBytes": 3227844608,
+        "commitLimitBytes": 20261367808,
+        "handles": 51106,
+        "idle": 25303906250,
+        "kernel": 27724218750,
+        "physicalAvailableBytes": 13954277376,
+        "physicalTotalBytes": 17174360064,
+        "processes": 145,
+        "threads": 1233,
+        "user": 30529062500
+      },
+      "threads": null
+    },
+    {
+      "event": "ui-settled",
+      "label": "step-11",
+      "settled": true,
+      "ms": 73
+    },
+    {
+      "event": "ui-conditions",
+      "label": "minimum-welcome",
+      "processes": 120,
+      "intervalMs": 1000,
+      "dpiScale": 1,
+      "gpus": [
+        {
+          "id": "7001",
+          "clockMhz": 1972,
+          "clockMaxMhz": 3105,
+          "boardPowerWatts": 26.366302490234375
+        }
+      ]
+    },
+    {
+      "event": "ui-retained-frames",
+      "label": "minimum-welcome",
+      "fastFrames": 0
+    },
+    {
+      "event": "ui-chart-states",
+      "label": "minimum-welcome",
+      "charts": []
+    },
+    {
+      "event": "ui-work",
+      "label": "minimum-welcome",
+      "serializeUs": 0,
+      "backgroundGroupUs": 0,
+      "timelineUs": 211,
+      "rowsUs": 1925,
+      "rowsMaxUs": 463,
+      "rowBuilds": 15
+    },
+    {
+      "event": "ui-chart-work",
+      "label": "minimum-welcome",
+      "rasterBuilds": 3,
+      "rasterMicros": 33493,
+      "peakRasterBuildBytes": 5064252,
+      "memory": {
+        "displayedImages": 0,
+        "displayedBytes": 0,
+        "pendingTasks": 0,
+        "readyImages": 0,
+        "readyBytes": 0,
+        "reservedBytes": 0
+      }
+    },
+    {
+      "event": "ui-memory",
+      "label": "minimum-welcome",
+      "icons": {
+        "entries": 0,
+        "entryCapacity": 0,
+        "uniqueSources": 0,
+        "pinnedPngBytes": 0,
+        "encodedImages": 0,
+        "encodedImageBytes": 0,
+        "decodedImages": 0,
+        "decodedPixelBytes": 0
+      },
+      "metadata": {
+        "paths": 0,
+        "pathCapacity": 0,
+        "pendingPaths": 0,
+        "pendingBytes": 0,
+        "sourceImages": 0,
+        "sourcePngBytes": 0
+      },
+      "tables": {
+        "tables": 4,
+        "shapeActiveEntries": 0,
+        "shapeActiveCapacity": 0,
+        "shapeWarmEntries": 0,
+        "shapeWarmCapacity": 0,
+        "uniqueLineLayouts": 0,
+        "shapeRunAndGlyphCapacityBytes": 0,
+        "cellSlots": 0,
+        "nameSlots": 0,
+        "cellAndNameCapacityBytes": 0
+      },
+      "timeline": {
+        "metricSeries": 79,
+        "metricPoints": 79,
+        "metricCapacity": 316,
+        "processHistories": 120,
+        "groupHistories": 23,
+        "sharedGroupHistories": 0,
+        "usageValues": 286,
+        "usageCapacity": 1144,
+        "timestamps": 1,
+        "timestampCapacity": 4,
+        "sampleCapacityBytes": 16768
+      },
+      "recentHistory": null,
+      "snapshots": {
+        "uniqueSnapshots": 1,
+        "processRows": 120,
+        "processRowCapacityBytes": 58560,
+        "otherVectorCapacityBytes": 1688
+      }
+    },
+    {
+      "event": "ui-caption",
+      "label": "minimum-welcome",
+      "registered": 7,
+      "dragPoints": 67,
+      "actionsAreClient": true,
+      "stretchDrags": false,
+      "keepOnTopIsClient": false,
+      "underCaptionsDrags": true,
+      "minimize": true,
+      "maximize": true,
+      "close": true
+    },
+    {
+      "event": "ui-frame-duration",
+      "label": "minimum-welcome",
+      "drawP50Ms": 6.774783,
+      "drawP95Ms": 41.648127,
+      "drawP99Ms": 77.201407,
+      "drawMaxMs": 77.201407
+    },
+    {
+      "event": "ui-layout",
+      "label": "minimum-welcome",
+      "page": "settings",
+      "device": "cpu",
+      "vitals": {
+        "targetVisible": false,
+        "items": 0,
+        "height": 0,
+        "target": 0,
+        "pageHeight": 354,
+        "requiredHeight": 522.142333984375,
+        "settled": true,
+        "activeCharts": 0
+      },
+      "visibility": {
+        "enabled": false,
+        "pids": []
+      },
+      "processTree": {
+        "view": "apps",
+        "visibleRows": 0,
+        "visibleChildren": 0,
+        "expandedParents": 0,
+        "searching": false,
+        "titles": [],
+        "heldOrder": false,
+        "selectedInView": null
+      },
+      "selectedRow": null,
+      "animations": {
+        "ui": false,
+        "window": false,
+        "charts": "Off"
+      },
+      "cpuTemperatureHistory": {
+        "recentSamples": 0,
+        "recentMissing": 0,
+        "last": null
+      },
+      "systemBackdrop": true,
+      "backgroundAlpha": 0,
+      "graphics": {
+        "softwareRequested": false,
+        "software": false,
+        "requestedAdapter": "auto",
+        "adapter": {
+          "vendorId": 5140,
+          "deviceId": 140,
+          "subSysId": 0,
+          "pci": [
+            0,
+            22048,
+            57543
+          ]
+        }
+      },
+      "userGroups": {
+        "mode": "auto",
+        "grouped": false,
+        "users": 1,
+        "headings": []
+      },
+      "dialog": {
+        "kind": "onboarding",
+        "title": "Karşılama rehberi",
+        "step": 0,
+        "stepScrollY": 172,
+        "ready": true,
+        "hasError": false,
+        "identity": null,
+        "allPrivileges": null,
+        "identitySummary": null,
+        "failureKind": null,
+        "settled": true,
+        "centered": true,
+        "top": 36.5,
+        "height": 407,
+        "scrollY": 0
+      },
+      "tray": {
+        "visible": false,
+        "panel": false,
+        "samplingShown": true,
+        "cutScrolls": false,
+        "cutEnd": false
+      },
+      "monitors": {
+        "desktop": null,
+        "taskbar": null,
+        "taskbarStyle": "labels",
+        "taskbarSize": "medium",
+        "taskbarRows": 2,
+        "taskbarColored": false,
+        "taskbarOpacity": 100,
+        "taskbarFormat": {
+          "brief": false,
+          "megabytes": false,
+          "decimals": "auto",
+          "bare": false,
+          "average": 1
+        },
+        "taskbarValues": [],
+        "taskbarNames": {},
+        "taskbarSwapped": [],
+        "taskbarLabels": [],
+        "taskbarCut": [],
+        "taskbarLit": null,
+        "naming": null,
+        "kinds": {
+          "desktop": [
+            "cpu",
+            "memory",
+            "gpu",
+            "disk",
+            "network",
+            "other"
+          ],
+          "taskbar": [
+            "cpu",
+            "memory",
+            "gpu",
+            "disk",
+            "network",
+            "other"
+          ]
+        },
+        "taskbarMetrics": [
+          "cpu",
+          "memory",
+          "network"
+        ],
+        "thresholds": {},
+        "taskbarDisplay": "",
+        "taskbarFont": "",
+        "taskbarOn": null,
+        "displays": [
+          "\\\\?\\DISPLAY#MSH062E#5&1a097cd8&0&UID5527112#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7}"
+        ],
+        "taskbarPanel": [
+          {
+            "kind": "cpu",
+            "devices": [
+              {
+                "tab": "",
+                "chosen": false,
+                "options": [
+                  {
+                    "key": "cpu",
+                    "on": true,
+                    "cut": false
+                  },
+                  {
+                    "key": "cpuTemperature",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "cpuClock",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "cpuPower",
+                    "on": false,
+                    "cut": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "memory",
+            "devices": [
+              {
+                "tab": "",
+                "chosen": false,
+                "options": [
+                  {
+                    "key": "memory",
+                    "on": true,
+                    "cut": false
+                  },
+                  {
+                    "key": "memoryUsed",
+                    "on": false,
+                    "cut": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "gpu",
+            "devices": [
+              {
+                "tab": "",
+                "chosen": false,
+                "options": [
+                  {
+                    "key": "gpu",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "gpuTemperature",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "gpuMemory",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "gpuClock",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "gpuPower",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "gpuFan",
+                    "on": false,
+                    "cut": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "disk",
+            "devices": [
+              {
+                "tab": "Akıllı disk gösterimi",
+                "chosen": false,
+                "options": [
+                  {
+                    "key": "disk",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "diskActive",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "diskTemperature",
+                    "on": false,
+                    "cut": false
+                  }
+                ]
+              },
+              {
+                "tab": "C:",
+                "chosen": false,
+                "options": [
+                  {
+                    "key": "disk@disk:nvme|Samsung SSD 990 PRO 2TB|2000000000000",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "diskActive@disk:nvme|Samsung SSD 990 PRO 2TB|2000000000000",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "diskTemperature@disk:nvme|Samsung SSD 990 PRO 2TB|2000000000000",
+                    "on": false,
+                    "cut": false
+                  }
+                ]
+              },
+              {
+                "tab": "D: E:",
+                "chosen": false,
+                "options": [
+                  {
+                    "key": "disk@disk:sata|WDC WD40EZAZ-00SF3B0|4000000000000",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "diskActive@disk:sata|WDC WD40EZAZ-00SF3B0|4000000000000",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "diskTemperature@disk:sata|WDC WD40EZAZ-00SF3B0|4000000000000",
+                    "on": false,
+                    "cut": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "network",
+            "devices": [
+              {
+                "tab": "",
+                "chosen": false,
+                "options": [
+                  {
+                    "key": "network",
+                    "on": true,
+                    "cut": false
+                  },
+                  {
+                    "key": "network@nic:Intel(R) Wi-Fi 6E AX211 160MHz|WLAN",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "network@nic:Hyper-V Virtual Ethernet Adapter|vEthernet (WSL)",
+                    "on": false,
+                    "cut": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "other",
+            "devices": [
+              {
+                "tab": "",
+                "chosen": false,
+                "options": [
+                  {
+                    "key": "battery",
+                    "on": false,
+                    "cut": false
+                  },
+                  {
+                    "key": "uptime",
+                    "on": false,
+                    "cut": false
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "toasts": [],
+      "diagnosticCopy": null,
+      "diagnosticCopyReady": false,
+      "skippedRequest": {
+        "command": "watch_process",
+        "args": {
+          "action": {
+            "op": "status"
+          }
+        }
+      },
+      "performance": {
+        "devices": [
+          "cpu",
+          "memory",
+          "disk:0",
+          "disk:1",
+          "nic:1",
+          "nic:2",
+          "gpu:7001",
+          "bat:0"
+        ],
+        "hidden": [],
+        "diskOrder": "number",
+        "arranged": [],
+        "selected": "cpu",
+        "kernelTime": true,
+        "cpuMode": "overall",
+        "coreFilter": "all",
+        "overallSeries": 2,
+        "coreSeries": null,
+        "coreColumns": 0,
+        "coreRoom": [
+          0,
+          0,
+          0
+        ],
+        "coreCaption": "full",
+        "coreKinds": [
+          "p",
+          "e"
+        ],
+        "diskDetails": null
+      },
+      "star": {
+        "shown": false,
+        "remind": true
+      },
+      "history": {
+        "page": "system",
+        "follow": true,
+        "picker": false,
+        "pickerState": null,
+        "chooser": null,
+        "ranges": null,
+        "axesMoving": false,
+        "held": false,
+        "range": "Last(300000)",
+        "view": [
+          1792731564000,
+          1792731864000
+        ],
+        "extent": [
+          1792731564000,
+          1792731864000
+        ],
+        "pin": null,
+        "selection": null,
+        "mode": "moment",
+        "lanes": [
+          {
+            "id": 1,
+            "reading": "cpu",
+            "overlay": "cpuTemp",
+            "weight": 1
+          }
+        ],
+        "active": 1,
+        "points": {
+          "count": 330,
+          "bucket": 1000,
+          "keys": [
+            "battery",
+            "cpu",
+            "cpuPeak",
+            "cpuTemp",
+            "diskRead",
+            "diskWrite",
+            "gpu",
+            "memTotal",
+            "memUsed",
+            "netReceive",
+            "netSend"
+          ]
+        },
+        "frameAt": null,
+        "hover": null,
+        "tableScrollY": 0,
+        "tableScrollMax": 728
+      },
+      "sequence": 60,
+      "timestamp": 1792731865090,
+      "processIcons": 0,
+      "allocationHeadroomBytes": 2044755968,
+      "nativeWindow": {
+        "visible": true,
+        "maximized": false,
+        "topmost": false,
+        "width": 640,
+        "height": 480,
+        "viewportMatchesClient": true
+      },
+      "width": 640,
+      "height": 480,
+      "scaleFactor": 1,
+      "remSize": 16,
+      "cpuPlot": [
+        294,
+        175,
+        690,
+        239
+      ],
+      "performanceScrollY": 0,
+      "performanceCardHeight": 361,
+      "aboutScroll": {
+        "max": 281,
+        "offset": 0,
+        "canScroll": true,
+        "atEnd": false
+      },
+      "settingsScrollY": 9919,
+      "settingsTop": 0,
+      "sections": {
+        "settings": "language",
+        "components": "tray",
+        "cards": {
+          "settings": [
+            16,
+            598
+          ],
+          "components": null
+        },
+        "search": {
+          "settings": {
+            "sections": [
+              "language",
+              "startup",
+              "hotkey",
+              "privilege",
+              "motion",
+              "data",
+              "ai",
+              "rules",
+              "update"
+            ],
+            "cards": 50
+          },
+          "components": {
+            "sections": [],
+            "cards": 0
+          }
+        }
+      },
+      "pickedRows": [],
+      "watch": null,
+      "watchAction": null,
+      "lastCopy": null,
+      "tableCsv": null,
+      "caption": {
+        "keepOnTop": false,
+        "keepOnTopIsClient": false,
+        "underCaptionsDrags": true
+      },
+      "pageBar": {
+        "level": 2,
+        "tabIcons": true,
+        "pickingWindow": false,
+        "pickWindowLeftOfMore": true,
+        "tabViewport": [
+          12,
+          48,
+          388,
+          80
+        ],
+        "tabTargets": {
+          "about": [
+            348,
+            48,
+            388,
+            80
+          ],
+          "components": [
+            264,
+            48,
+            304,
+            80
+          ],
+          "history": [
+            222,
+            48,
+            262,
+            80
+          ],
+          "network": [
+            180,
+            48,
+            220,
+            80
+          ],
+          "performance": [
+            54,
+            48,
+            94,
+            80
+          ],
+          "processes": [
+            12,
+            48,
+            52,
+            80
+          ],
+          "services": [
+            96,
+            48,
+            136,
+            80
+          ],
+          "settings": [
+            306,
+            48,
+            346,
+            80
+          ],
+          "startup": [
+            138,
+            48,
+            178,
+            80
+          ]
+        },
+        "selectedTabVisible": true
+      }
+    },
+    {
+      "event": "ui-render-counts",
+      "label": "minimum-welcome",
+      "desktop": 24,
+      "chartTicks": 0,
+      "sort": null,
+      "descending": false
+    },
+    {
+      "dpi": 96,
+      "event": "resized",
+      "height": 860,
+      "qpc100ns": 14573320157,
+      "width": 1240
+    },
+    {
+      "atMs": 4594.7127,
+      "event": "sample",
+      "gpu": null,
+      "observedProcesses": [],
+      "peakJobCommit": 114315264,
+      "processes": [
+        {
+          "cpuCycles": 3583582547,
+          "cpuMs": 1500,
+          "created": 134411427133415620,
+          "gdiObjects": 53,
+          "handles": 415,
+          "peakPrivateBytes": 112820224,
+          "pid": 2348,
+          "privateBytes": 102584320,
+          "privateWorkingSet": 89792512,
+          "userObjects": 19,
+          "workingSet": 156852224
+        },
+        {
+          "cpuCycles": 25295422,
+          "cpuMs": 0,
+          "created": 134411427133544000,
+          "gdiObjects": 10,
+          "handles": 100,
+          "peakPrivateBytes": 1642496,
+          "pid": 4364,
+          "privateBytes": 1495040,
+          "privateWorkingSet": 1040384,
+          "userObjects": 3,
+          "workingSet": 8249344
+        }
+      ],
+      "system": {
+        "commitBytes": 3239784448,
+        "commitLimitBytes": 20261367808,
+        "handles": 51103,
+        "idle": 25320625000,
+        "kernel": 27741718750,
+        "physicalAvailableBytes": 13953241088,
+        "physicalTotalBytes": 17174360064,
+        "processes": 145,
+        "threads": 1237,
+        "user": 30532187500
+      },
+      "threads": null
+    },
+    {
+      "event": "ui-settled",
+      "label": "step-12",
+      "settled": true,
+      "ms": 76
+    },
+    {
+      "atMs": 5098.1593,
+      "event": "sample",
+      "gpu": null,
+      "observedProcesses": [],
+      "peakJobCommit": 114315264,
+      "processes": [
+        {
+          "cpuCycles": 3589979608,
+          "cpuMs": 1500,
+          "created": 134411427133415620,
+          "gdiObjects": 53,
+          "handles": 415,
+          "peakPrivateBytes": 112820224,
+          "pid": 2348,
+          "privateBytes": 99782656,
+          "privateWorkingSet": 86990848,
+          "userObjects": 19,
+          "workingSet": 154050560
+        },
+        {
+          "cpuCycles": 25295422,
+          "cpuMs": 0,
+          "created": 134411427133544000,
+          "gdiObjects": 10,
+          "handles": 100,
+          "peakPrivateBytes": 1642496,
+          "pid": 4364,
+          "privateBytes": 1495040,
+          "privateWorkingSet": 1040384,
+          "userObjects": 3,
+          "workingSet": 8249344
+        }
+      ],
+      "system": {
+        "commitBytes": 3240030208,
+        "commitLimitBytes": 20261367808,
+        "handles": 51447,
+        "idle": 25340312500,
+        "kernel": 27761406250,
+        "physicalAvailableBytes": 13952040960,
+        "physicalTotalBytes": 17174360064,
+        "processes": 147,
+        "threads": 1247,
+        "user": 30532500000
+      },
+      "threads": null
+    },
+    {
+      "code": 0,
+      "event": "exited",
+      "focusViolations": 0
+    }
+  ],
+  "stderr": "",
+  "exitCode": 0
+}
